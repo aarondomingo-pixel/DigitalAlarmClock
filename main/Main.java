@@ -1,0 +1,9 @@
+package main;
+
+import ui.ClockWindow;
+
+public class Main {
+    public static void main(String[] args) {
+        new ClockWindow();
+    }
+}
